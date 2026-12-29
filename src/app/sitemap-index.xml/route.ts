@@ -7,7 +7,7 @@ import {
 } from "@/lib/sitemapData";
 
 export function GET() {
-  const children = ["index.xml", "image-sitemap.xml"];
+  const children = ["sitemap.xml", "image-sitemap.xml"];
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

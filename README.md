@@ -12,8 +12,9 @@ Mobile-first Next.js landing page for the **BetAA Game** Android APK.
 ## Sitemaps
 
 - Main: `https://betaa-app.com.pk/sitemap-index.xml`
-- Pages: `https://betaa-app.com.pk/index.xml`
+- Pages: `https://betaa-app.com.pk/sitemap.xml`
 - Images: `https://betaa-app.com.pk/image-sitemap.xml`
+- Alias: `https://betaa-app.com.pk/index.xml` (same page URLs as `sitemap.xml`)
 
 ## Content
 
